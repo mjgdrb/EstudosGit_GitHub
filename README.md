@@ -5,13 +5,17 @@ Repositório criado para estudo de *Git e GitHub* do **Curso em Vídeo**
 
 Linha adicionada de forma remota pelo GitHub
 
--> Markdown
+# -> Markdown
+
+Títulos:
 
 # Título Nível 1
 
 ## Título Nível 2
 
 ### Título Nível 3
+
+-Formatações:
 
 **Negrito**
 
@@ -25,9 +29,13 @@ _Itálico_
 
 __*Negrito e Itálico*__
 
+-Linhas:
+
 ---
 
 ***
+
+-Listas:
 
 Lista numerada:
 
