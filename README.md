@@ -65,3 +65,10 @@ Lista de Tarefas:
 ### - Links:
 
 [Meu github](https://github.com/mjgdrb)
+
+### - Tabelas
+
+Num|Nome|Nota
+---|---|---
+1 | Ana | 9,9
+2 | Maria | 8,5
