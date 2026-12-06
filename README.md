@@ -74,3 +74,10 @@ Num|Nome|Versão
 ### - Comandos
 
 `document.getElementById()`
+
+### - Códigos
+
+```
+n = int(input("Valor: "))
+print("par") if n % 2 == 0 else print("impar")
+```
