@@ -9,7 +9,7 @@ Linha adicionada de forma remota pelo GitHub
 
 ### - Emoji:
 
-🤙
+🤓🤙
 
 ### - Títulos:
 
