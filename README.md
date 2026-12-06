@@ -57,3 +57,11 @@ Lista de Tarefas:
 - [ ] Editar
 - [ ] Revisar
 - [ ] Finalizar
+
+-Imagens:
+
+<img width="200" height="200" alt="BabyZoroark" src="https://github.com/user-attachments/assets/8a79e7d6-964a-4f2c-9476-f6ce368c8510" />
+
+-Links:
+
+[Meu github](https://github.com/mjgdrb)
