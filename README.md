@@ -18,16 +18,14 @@ Linha adicionada de forma remota pelo GitHub
 ### - Formatações:
 
 **Negrito**
-
 __Negrito__
 
 *Itálico*
-
 _Itálico_
 
-~~Riscado~~
-
 __*Negrito e Itálico*__
+
+~~Riscado~~
 
 ### - Linhas:
 
@@ -72,3 +70,7 @@ Num|Nome|Versão
 ---|---|---
 1 | HTML | 5
 2 | CSS | 3
+
+### - Comandos
+
+`document.getElementById()`
