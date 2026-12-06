@@ -7,7 +7,7 @@ Linha adicionada de forma remota pelo GitHub
 
 # -> Markdown
 
-###-Títulos:
+###Títulos:
 
 # Título Nível 1
 
@@ -15,7 +15,7 @@ Linha adicionada de forma remota pelo GitHub
 
 ### Título Nível 3
 
-###-Formatações:
+###Formatações:
 
 **Negrito**
 
@@ -29,13 +29,13 @@ _Itálico_
 
 __*Negrito e Itálico*__
 
-###-Linhas:
+###Linhas:
 
 ---
 
 ***
 
-###-Listas:
+###Listas:
 
 Lista numerada:
 
@@ -58,10 +58,10 @@ Lista de Tarefas:
 - [ ] Revisar
 - [ ] Finalizar
 
-###-Imagens:
+###Imagens:
 
 <img width="200" height="200" alt="BabyZoroark" src="https://github.com/user-attachments/assets/8a79e7d6-964a-4f2c-9476-f6ce368c8510" />
 
-###-Links:
+###Links:
 
 [Meu github](https://github.com/mjgdrb)
