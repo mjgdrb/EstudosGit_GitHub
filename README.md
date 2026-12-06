@@ -7,6 +7,10 @@ Linha adicionada de forma remota pelo GitHub
 
 # -> Markdown
 
+### - Emoji:
+
+🤙
+
 ### - Títulos:
 
 # Título Nível 1
