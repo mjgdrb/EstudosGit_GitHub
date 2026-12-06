@@ -68,7 +68,7 @@ Lista de Tarefas:
 
 ### - Tabelas
 
-Num|Nome|Nota
+Num|Nome|Versão
 ---|---|---
-1 | Ana | 9,9
-2 | Maria | 8,5
+1 | Minecraft | 1.16.5
+2 | The Sims | 4
