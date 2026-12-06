@@ -70,5 +70,5 @@ Lista de Tarefas:
 
 Num|Nome|Versão
 ---|---|---
-1 | Minecraft | 1.16.5
-2 | The Sims | 4
+1 | HTML | 5
+2 | CSS | 3
